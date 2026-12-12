@@ -1,0 +1,26 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+# Caddy's dev CA (caddy-dev's /data) and the prod-parity CA copy: machine-local, private keys.
+.local/
+.env
+.nitro
+.tanstack
+.wrangler
+.output
+.vinxi
+__unconfig*
+todos.json
+!.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# dotenv environment variable files
+.env.*
+!.env.example
+
+# Playwright
+test-results/
+playwright-report/
